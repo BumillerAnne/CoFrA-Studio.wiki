@@ -1,0 +1,1 @@
+We aim to identify the needs in industry regarding adaptive authentication. Therefore, we design a survey to uncover experts' thoughts on the relation of context information and authentication mechanisms. 
