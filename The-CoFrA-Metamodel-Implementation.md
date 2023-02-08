@@ -6,3 +6,4 @@ We provide the following files:
 * .ecore file
 * .aird file
 * .genmodel file
+* .ocl file
