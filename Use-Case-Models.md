@@ -1,4 +1,1 @@
-Model Instances .xmi
-* Literature 
-* Hypothetical Cases
-* Real-World Case
+We provide some use cases in the .xmi format ([the use cases are described here](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gNrG1icAAAAJ&citation_for_view=gNrG1icAAAAJ:pyW8ca7W8N0C))
