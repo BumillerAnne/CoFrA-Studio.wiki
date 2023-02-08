@@ -1,4 +1,6 @@
-Welcome to the CoFrA wiki!
+Welcome to the CoFrA Studio
+![CoFrA Studio-1(3)](https://user-images.githubusercontent.com/104377208/217489714-101846a6-bb5c-46b2-86ae-3aca4d0992a2.png)
+!
 CoFrA supports the **adaptive authentication system designers** in the complex trade-
 off analysis between context information, risks and authentication
 mechanisms, according to usability, deployability, security and
@@ -14,5 +16,7 @@ and a set of constraints that specify their meaning.
 Therefore, it provides a **concrete language to determine the relevant authentica-**
 **tion mechanisms (characterized by a set of properties that ensure**
 **their appropriateness) in a given context**. 
+
+We propose a ** graphical modeling workbench** which is available to the users of our approach and allows them to create, visualize and edit CoFrA models. Hence, the users can create an authentication model conform with the metamodel proposed in [our work](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gNrG1icAAAAJ&citation_for_view=gNrG1icAAAAJ:pyW8ca7W8N0C).
 
 
