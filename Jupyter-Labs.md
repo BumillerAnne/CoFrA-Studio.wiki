@@ -1,0 +1,1 @@
+With the help of Jupyter Labs, we propose an interface allowing the user to evaluate the created models on different user paths. The configuration file is available [here](https://github.com/BumillerAnne/CoFrA-Studio/blob/main/bench_config.ipynb).
