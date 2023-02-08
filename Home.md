@@ -1,6 +1,6 @@
-Welcome to the CoFrA Studio
-![CoFrA Studio-1(3)](https://user-images.githubusercontent.com/104377208/217489714-101846a6-bb5c-46b2-86ae-3aca4d0992a2.png)
-!
+Welcome to the CoFrA Studio!
+[CoFrA Studio-1(3)](https://user-images.githubusercontent.com/104377208/217489714-101846a6-bb5c-46b2-86ae-3aca4d0992a2.png)
+
 CoFrA supports the **adaptive authentication system designers** in the complex trade-
 off analysis between context information, risks and authentication
 mechanisms, according to usability, deployability, security and
